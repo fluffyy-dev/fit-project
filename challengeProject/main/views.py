@@ -1,5 +1,8 @@
-from django.http import HttpResponse
+from django.shortcuts import render
 
 
-def index(request):
-    return HttpResponse("hello")
+def index(response):
+    return render(response, "main/home.html")
+
+def settings(response):
+    return render(response, "settings/settings.html")

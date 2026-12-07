@@ -129,6 +129,8 @@ MAILERS = {
     },
 }
 
+LOGIN_REDIRECT_URL = "/"
+LOGOUT_REDIRECT_URL = "/"
 
 # Crispyy
 CRISPY_ALLOWED_TEMPLATE_PACKS = "bootstrap4"

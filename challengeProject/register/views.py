@@ -1,5 +1,5 @@
 from django.shortcuts import render, redirect
-from .forms import RegisterForm, Profile
+from .forms import RegisterForm #, Profile
 
 
 # Create your views here.
@@ -9,11 +9,11 @@ def register(response):
         if form.is_valid():
             form.save()
 
-            profile = Profile()
-            # deafult profile stuff here
-            profile.save()
+            # profile = Profile()
+            # # deafult profile stuff here
+            # profile.save()
 
-        return redirect("/home")
+            return redirect("/")
     else:
         form = RegisterForm()
 
