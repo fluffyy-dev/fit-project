@@ -1,0 +1,18 @@
+{% extends "main/base.html" %}
+
+{% block title %}Create Match{% endblock %}
+
+{% load crispy_forms_tags %}
+
+
+{% block header %}Create a Match{% endblock %}
+
+{% block content %}
+
+<form method="post">
+    {% csrf_token %}
+    {{ form|crispy }}
+    <input type="submit" value="Submit">
+</form>
+
+{% endblock %}

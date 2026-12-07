@@ -1,10 +1,13 @@
-{% extends "main/base.html" %}
+{% extends "main/base2.html" %}
 
 {% block title %}
-Login Here
+Login
 {% endblock %}
 
 {% load crispy_forms_tags %}
+
+
+{% block header %}Account Login{% endblock %}
 
 {% block content %}
      <form method="post" class="from-group">

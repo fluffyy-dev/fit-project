@@ -6,3 +6,6 @@ def index(response):
 
 def settings(response):
     return render(response, "settings/settings.html")
+
+def choose(response):
+    return render(response, "play/choose.html")

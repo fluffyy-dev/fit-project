@@ -18,10 +18,14 @@ Including another URLconf
 from django.contrib import admin
 from django.urls import path, include
 from register import views as v
+from matches import views as matchesViews
 
 urlpatterns = [
     path('admin/', admin.site.urls),
     path("register/", v.register, name="register"),
+    path("create/", matchesViews.createMatch, name="createMatch"),
+    path("join/", matchesViews.join, name="join"),
+    path("play/", matchesViews.play, name="play"),
     path('', include("main.urls")),
     path('', include("django.contrib.auth.urls")),
 ]

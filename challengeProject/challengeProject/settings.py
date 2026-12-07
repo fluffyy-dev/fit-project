@@ -37,6 +37,7 @@ INSTALLED_APPS = [
     "django.contrib.messages",
     "django.contrib.staticfiles",
     'main.apps.MainConfig',
+    "matches",
     "crispy_forms",
     "crispy_bootstrap4",
     'register',

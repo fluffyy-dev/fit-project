@@ -1,0 +1,11 @@
+{% extends "main/base.html" %}
+
+{% block title %}Play{% endblock %}
+
+
+{% block header %}Join or Create a Match{% endblock %}
+
+{% block content %}
+    <button class="pagelink" onclick="javascript:document.location='/join'">Join Match</button>
+    <button class="pagelink" onclick="javascript:document.location='/create'">Create Match</button>
+{% endblock %}
