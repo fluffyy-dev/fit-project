@@ -1,8 +1,6 @@
 from django.shortcuts import render, redirect
-from .forms import RegisterForm #, Profile
+from .forms import RegisterForm #, Profile # Will add profiles if we have time
 
-
-# Create your views here.
 def register(response):
     if response.method == "POST":
         form = RegisterForm(response.POST)
